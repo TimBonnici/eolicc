@@ -2,6 +2,6 @@ title: EOLiCC Seminars
 description: Talks from the London End of Life in Critical Care (EOLiCC) Seminars
 author: EOLiCC
 
-theme: jekyll-theme-tufte
-plugins:
-  - jekyll-theme-tufte
+theme: typographical
+permalink: /:year-:month-:day/:title
+paginate: 5
