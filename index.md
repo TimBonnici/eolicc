@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Seminars
+title: EOLiCC Seminars
 ---
 
 ## November 2026
