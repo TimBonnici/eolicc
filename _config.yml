@@ -1,0 +1,6 @@
+title: EOLiCC Seminars
+description: Talks from the London End of Life in Critical Care (EOLiCC) Seminars
+
+theme: jekyll-theme-tufte
+plugins:
+  - jekyll-theme-tufte
