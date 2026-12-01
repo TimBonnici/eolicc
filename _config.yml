@@ -5,5 +5,8 @@ theme: typographical
 permalink: /:year-:month-:day/:title
 paginate: 5
 
+author:
+  name: EOLiCC
+
 include:
   - _pages
