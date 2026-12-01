@@ -1,0 +1,11 @@
+---
+---
+
+@import 'typographical';
+
+/* Keep page titles in normal case */
+.page .post-title,
+.post .post-title,
+.catalogue-title {
+  text-transform: none;
+}
